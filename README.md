@@ -2,6 +2,18 @@
 
 A mod for the ZX Spectrum Next of the Spectrum game Kokotoni Wilf, by Elite, with 256-colour pictures. The game plays as the original does, in the same 62 rooms. Wilf and the monsters are hardware sprites, and they move on every video frame. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/title.png" width="256" height="192" alt="Two dinosaurs pull out the words Kokotoni Wilf"> <img src="docs/screenshots/castle.png" width="256" height="192" alt="Wilf flies by a castle with a cannon and an archer"> <img src="docs/screenshots/witch.png" width="256" height="192" alt="Wilf flies over a witch on a fire, at night">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Kokotoni Wilf Enhancer](https://spun.nextbestnetwork.com/catalogue/v5z0ls). On a Next with SPUN:
+
+```
+.spun get v5z0ls
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/v5z0ls/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/kokotoni_wilf](https://www.stalepixels.com/dev/spooge/kokotoni_wilf/).
+
 The dragons' amulet is in pieces, and the pieces are spread over six times, from a million years BC to 2001. Fly through each time and take every piece. Then a gate opens to the next time.
 
 ## Play
