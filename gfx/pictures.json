@@ -1,0 +1,1388 @@
+{
+ "regions": [
+  {
+   "name": "main",
+   "page": 48,
+   "first": "0x6000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7527,
+     "length": 40960
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "main",
+   "region": "main",
+   "page": 53,
+   "pages": 5,
+   "pictures": [
+    "wilf",
+    "monster",
+    "word",
+    "panel"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "cast",
+   "first": 0,
+   "count": 209
+  },
+  {
+   "name": "panel",
+   "first": 224,
+   "count": 32
+  }
+ ],
+ "pictures": [
+  {
+   "id": "wilf/8948",
+   "address": "0x8948",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8968",
+   "address": "0x8968",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8988",
+   "address": "0x8988",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/89a8",
+   "address": "0x89A8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/89c8",
+   "address": "0x89C8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/89e8",
+   "address": "0x89E8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8a08",
+   "address": "0x8A08",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8a28",
+   "address": "0x8A28",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8a48",
+   "address": "0x8A48",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8a68",
+   "address": "0x8A68",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8a88",
+   "address": "0x8A88",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "wilf/8aa8",
+   "address": "0x8AA8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7d00_16x16",
+   "address": "0x7D00",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7d20_16x16",
+   "address": "0x7D20",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7d40_16x16",
+   "address": "0x7D40",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7d60_16x16",
+   "address": "0x7D60",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7d80_16x16",
+   "address": "0x7D80",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7da0_16x16",
+   "address": "0x7DA0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7dc0_16x16",
+   "address": "0x7DC0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7de0_16x16",
+   "address": "0x7DE0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e00_16x16",
+   "address": "0x7E00",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e40_16x16",
+   "address": "0x7E40",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e60_16x8",
+   "address": "0x7E60",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e70_16x8",
+   "address": "0x7E70",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e80_16x8",
+   "address": "0x7E80",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7e90_16x8",
+   "address": "0x7E90",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7ea0_16x8",
+   "address": "0x7EA0",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7eb0_16x8",
+   "address": "0x7EB0",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7ec0_16x8",
+   "address": "0x7EC0",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7ee0_16x16",
+   "address": "0x7EE0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7f10_16x16",
+   "address": "0x7F10",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7f30_16x16",
+   "address": "0x7F30",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7f50_16x16",
+   "address": "0x7F50",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7f70_16x16",
+   "address": "0x7F70",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7f90_16x16",
+   "address": "0x7F90",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7fb0_16x16",
+   "address": "0x7FB0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7fd0_16x8",
+   "address": "0x7FD0",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7fe0_16x8",
+   "address": "0x7FE0",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/7ff0_24x8",
+   "address": "0x7FF0",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8008_24x8",
+   "address": "0x8008",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8020_24x8",
+   "address": "0x8020",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8038_24x8",
+   "address": "0x8038",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8050_24x8",
+   "address": "0x8050",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8068_24x8",
+   "address": "0x8068",
+   "width_bytes": 3,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8080_16x16",
+   "address": "0x8080",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/80a0_16x16",
+   "address": "0x80A0",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8120_16x16",
+   "address": "0x8120",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8140_16x16",
+   "address": "0x8140",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8160_8x8",
+   "address": "0x8160",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8168_8x8",
+   "address": "0x8168",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8170_8x8",
+   "address": "0x8170",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8178_16x16",
+   "address": "0x8178",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8198_16x16",
+   "address": "0x8198",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/81b8_8x8",
+   "address": "0x81B8",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/81c0_8x8",
+   "address": "0x81C0",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/81c8_16x16",
+   "address": "0x81C8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/81e8_16x16",
+   "address": "0x81E8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8208_16x16",
+   "address": "0x8208",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8228_16x8",
+   "address": "0x8228",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8238_16x8",
+   "address": "0x8238",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8248_16x8",
+   "address": "0x8248",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8258_16x8",
+   "address": "0x8258",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8268_16x16",
+   "address": "0x8268",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8288_16x16",
+   "address": "0x8288",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/82a8_16x16",
+   "address": "0x82A8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/82c8_16x16",
+   "address": "0x82C8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/82e8_16x16",
+   "address": "0x82E8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8308_16x16",
+   "address": "0x8308",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8328_16x16",
+   "address": "0x8328",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8348_16x16",
+   "address": "0x8348",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8368_16x8",
+   "address": "0x8368",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8378_16x8",
+   "address": "0x8378",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8398_16x16",
+   "address": "0x8398",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/83b8_16x16",
+   "address": "0x83B8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/83d8_16x16",
+   "address": "0x83D8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/83f6_16x24",
+   "address": "0x83F6",
+   "width_bytes": 2,
+   "height": 24,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8426_16x24",
+   "address": "0x8426",
+   "width_bytes": 2,
+   "height": 24,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8456_16x24",
+   "address": "0x8456",
+   "width_bytes": 2,
+   "height": 24,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8458_16x24",
+   "address": "0x8458",
+   "width_bytes": 2,
+   "height": 24,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8488_8x16",
+   "address": "0x8488",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8498_8x16",
+   "address": "0x8498",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84a8_8x16",
+   "address": "0x84A8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84b8_8x16",
+   "address": "0x84B8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84c8_8x16",
+   "address": "0x84C8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84d8_8x16",
+   "address": "0x84D8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84e8_8x16",
+   "address": "0x84E8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/84f8_8x16",
+   "address": "0x84F8",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8508_8x16",
+   "address": "0x8508",
+   "width_bytes": 1,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8518_16x8",
+   "address": "0x8518",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8538_16x16",
+   "address": "0x8538",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8558_16x16",
+   "address": "0x8558",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8578_16x16",
+   "address": "0x8578",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8598_16x16",
+   "address": "0x8598",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/85b8_16x16",
+   "address": "0x85B8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/85d8_16x16",
+   "address": "0x85D8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/85f8_16x16",
+   "address": "0x85F8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8618_16x16",
+   "address": "0x8618",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8638_16x16",
+   "address": "0x8638",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8658_16x16",
+   "address": "0x8658",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8678_16x16",
+   "address": "0x8678",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8698_16x16",
+   "address": "0x8698",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/86b8_16x16",
+   "address": "0x86B8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/86d8_16x16",
+   "address": "0x86D8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/86f8_16x16",
+   "address": "0x86F8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8718_8x32",
+   "address": "0x8718",
+   "width_bytes": 1,
+   "height": 32,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8738_16x16",
+   "address": "0x8738",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8758_16x16",
+   "address": "0x8758",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8778_16x16",
+   "address": "0x8778",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8798_16x16",
+   "address": "0x8798",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/87b8_16x16",
+   "address": "0x87B8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/87d8_16x16",
+   "address": "0x87D8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/87f8_16x16",
+   "address": "0x87F8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8818_16x16",
+   "address": "0x8818",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8838_24x16",
+   "address": "0x8838",
+   "width_bytes": 3,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8868_24x16",
+   "address": "0x8868",
+   "width_bytes": 3,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8898_24x16",
+   "address": "0x8898",
+   "width_bytes": 3,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8ac8_8x8",
+   "address": "0x8AC8",
+   "width_bytes": 1,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8ac8_16x8",
+   "address": "0x8AC8",
+   "width_bytes": 2,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "monster/8ac8_16x16",
+   "address": "0x8AC8",
+   "width_bytes": 2,
+   "height": 16,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "word/kokotoni",
+   "address": "0x7274",
+   "width_bytes": 8,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "word/wilf",
+   "address": "0x72B5",
+   "width_bytes": 4,
+   "height": 8,
+   "region": "main",
+   "kind": "bitmap",
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "panel/letters",
+   "region": "main",
+   "address": "0x7334",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 56,
+   "sets": [
+    "panel"
+   ]
+  }
+ ],
+ "data": []
+}

@@ -1,0 +1,8 @@
+view.c
+panel.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide_all.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_8bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
